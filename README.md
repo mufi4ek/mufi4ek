@@ -4,7 +4,7 @@
 
 
 
-**🎮 CS2 Player • ⚡ All-stack • 🛠️ Developing • 🎨 Branding**
+** CS2 Player •  All-stack •  Developing •  Branding**
 
 ---
 
