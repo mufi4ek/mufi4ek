@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://images.cooltext.com/5767819.gif" alt="mufi.dev banner" />
+  <img src="https://images.cooltext.com/5767820.gif" alt="mufi.dev banner" />
 </p>
 
 
